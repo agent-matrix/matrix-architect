@@ -13,6 +13,7 @@ authors = [{ name = "Matrix Suite" }]
 
 dependencies = [
   "fastapi>=0.111.0",
+  "jsonschema>=4.18",
   "uvicorn[standard]>=0.30.0",
   "httpx>=0.27.0",
   "pydantic>=2.7.0",
@@ -66,3 +67,6 @@ include = ["matrix_architect*"]
 
 [tool.ruff]
 line-length = 100
+
+[tool.setuptools.package-data]
+matrix_architect = ["contracts/*.schema.json"]

@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Reject dependency cycles and support opt-in, schema-checked compilation with a separate permission binding.
+
 - Standardized repository governance files (SECURITY.md, CONTRIBUTING.md,
   CODE_OF_CONDUCT.md, CODEOWNERS, .editorconfig, .gitattributes) as part of
   the Agent-Matrix alive-system synchronization.
